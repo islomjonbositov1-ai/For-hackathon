@@ -1,0 +1,288 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+::selection {
+  color: yellow;
+  background-color: black;
+}
+
+#body {
+  display: flex;
+}
+
+.bar {
+  position: relative;
+  left: 0;
+  max-width: 223px;
+  height: 1118px;
+}
+
+.logo {
+  padding: 38px 28px;
+  cursor: pointer;
+}
+
+.list {
+  margin: 0px 20px;
+  list-style: none;
+}
+
+.text {
+  width: 183px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  padding-left: 20px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.text:hover {
+  transform: scale(1.05);
+  background-color: #f6f6f7;
+  box-shadow: #f6f6f7 0px 0px 15px 1px;
+}
+
+.text:active {
+  transform: scale(1);
+  box-shadow: none;
+}
+
+.link {
+  text-decoration: none;
+  color: #8a8c90;
+  size: 14px;
+  font-weight: 500;
+}
+
+.bar_info {
+  width: 183px;
+  height: 229px;
+  background-color: #ffcb65;
+  margin: 263px 20px 28px 20px;
+  border-radius: 16px;
+}
+
+.bar_info_vegetables {
+  position: relative;
+}
+
+.carrot {
+  position: absolute;
+  top: 15px;
+  transition: all 0.3s ease;
+  z-index: 99;
+}
+
+.carrot:hover {
+  transform: translateY(-10px);
+}
+
+.veget {
+  position: absolute;
+  top: -55px;
+  right: -20px;
+  transition: all 0.3s ease;
+}
+
+.veget:hover {
+  transform: translateY(-10px);
+}
+
+.bar_info p {
+  padding: 105px 16px 12px 16px;
+  font-size: 12px;
+  /* font-weight: 700; */
+  line-height: 150%;
+}
+
+.important {
+  font-weight: 700;
+}
+
+.bar_info button {
+  font-size: 12px;
+  line-height: 100%;
+  font-weight: 500;
+  padding: 11px 14px;
+  border: 0;
+  border-radius: 10px;
+  margin-left: 16px;
+  color: #272932;
+  background-color: #c2e66e;
+  transition: all 0.3s;
+}
+
+.bar_info button:hover {
+  transform: scale(1.05);
+}
+
+.bar_info button:active {
+  transform: scale(1);
+  opacity: 0.8;
+}
+
+.bar_btn {
+  width: 183px;
+  height: 40px;
+  border-radius: 14px;
+  border: 0;
+  background-color: #f9f4f2;
+  color: #8a8c90;
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 100%;
+  margin-left: 20px;
+  transition: all 0.3s ease;
+}
+
+.bar_btn:hover {
+  transform: scale(1.05);
+  box-shadow: gray 0px 0px 20px 0.001px;
+}
+
+.bar_btn:active {
+  transform: scale(1);
+  box-shadow: none;
+}
+
+.menu {
+  width: 872px;
+  height: 1118px;
+  padding: 28px;
+}
+
+.header {
+  width: 816px;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  margin-left: 4px;
+  justify-content: space-between;
+  margin-bottom: 28px;
+}
+
+.header h2 {
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 108%;
+  color: #272932;
+}
+
+.fa-solid {
+  cursor: pointer;
+}
+
+.header > div input,
+button {
+  border: none;
+  border-radius: 12px;
+}
+
+.header > div input {
+  width: 212px;
+  height: 40px;
+  background-color: #f6f6f7;
+  padding: 12px;
+  outline: blue;
+}
+
+.header_btn {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header_btn:hover {
+  transform: translateY(-5px);
+}
+
+.header_btn:active {
+  transform: translateY(2px);
+}
+
+.header_btn_two {
+  width: 104px;
+  height: 40px;
+  background: #c2e66e;
+  font-size: 14px;
+  font-weight: 500;
+  color: #272932;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.header_btn_two:hover {
+  transform: translateY(-5px);
+}
+
+.header_btn_two:active {
+  opacity: 0.9;
+  transform: translateY(2px);
+}
+
+.menu-info {
+  width: 816px;
+  height: 936px;
+}
+
+.featured {
+  width: 816px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.featured h2 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.burger {
+  background-color: transparent;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.burger:hover {
+  transform: scale(1.05);
+}
+
+.burger:active {
+  transform: scale(1);
+  opacity: 0.9;
+}
+
+.grilled {
+  width: 670px;
+  height: 338px;
+  background-color: #F9F4F2;
+  border-radius: 16px;
+  margin-top: 16px;
+  display: flex;
+}
+
+.grilled img {
+  margin: 20px;
+  transition: all 0.3s ease;
+}
+
+.grilled img:hover {
+  transform: scale(1.03);
+}
+
+.grilled_info {
+  width: 312px;
+  height: 298px;
+  background-color: pink;
+  margin: 20px;
+  border-radius: 10px;
+}
